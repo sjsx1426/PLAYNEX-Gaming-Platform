@@ -10,3 +10,9 @@ labels: enhancement
 ## User benefit
 
 ## Proposed solution
+
+## Acceptance criteria
+
+- [ ] Desktop behavior is covered.
+- [ ] Mobile behavior is covered.
+- [ ] Documentation is updated where needed.
