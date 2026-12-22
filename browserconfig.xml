@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<browserconfig>
+  <msapplication>
+    <tile>
+      <TileColor>#070a0d</TileColor>
+      <TileSquare150x150logo src="assets/playnex-mstile.svg"/>
+    </tile>
+  </msapplication>
+</browserconfig>
