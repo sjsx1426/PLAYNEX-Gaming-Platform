@@ -8,3 +8,9 @@ Report unacceptable behavior to the repository maintainers.
 
 This policy applies to repository discussions, pull requests, issue reports,
 code reviews, and other project-related community spaces.
+
+## Enforcement
+
+Maintainers may edit, remove, or reject contributions that violate these
+standards. Repeated or severe behavior may result in restricted repository
+access.
