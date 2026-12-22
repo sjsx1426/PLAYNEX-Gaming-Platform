@@ -1,0 +1,9 @@
+﻿{
+  "name": "PLAYNEX Gaming Platform",
+  "short_name": "PLAYNEX",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070a0d",
+  "theme_color": "#a2ff49",
+  "description": "A cyber-themed competitive gaming platform concept."
+}
