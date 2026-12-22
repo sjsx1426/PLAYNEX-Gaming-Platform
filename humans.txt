@@ -4,3 +4,5 @@ Team: PLAYNEX contributors
 Project: https://github.com/sjsx1426/PLAYNEX-Gaming-Platform
 Technology: HTML, CSS, JavaScript
 Theme: Cyber gaming
+License: MIT
+Last updated: 2026-12-22
