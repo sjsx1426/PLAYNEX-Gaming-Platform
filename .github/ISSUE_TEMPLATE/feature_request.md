@@ -16,3 +16,5 @@ labels: enhancement
 - [ ] Desktop behavior is covered.
 - [ ] Mobile behavior is covered.
 - [ ] Documentation is updated where needed.
+
+## Alternatives considered
