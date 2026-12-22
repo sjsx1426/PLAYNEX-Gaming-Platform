@@ -12,3 +12,10 @@ labels: bug
 ## Expected behavior
 
 ## Screenshots or evidence
+
+## Environment
+
+- Browser and version:
+- Operating system:
+- Viewport size:
+- Console output or error message:
