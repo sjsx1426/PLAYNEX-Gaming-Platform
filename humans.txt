@@ -1,0 +1,6 @@
+﻿PLAYNEX Gaming Platform
+
+Team: PLAYNEX contributors
+Project: https://github.com/sjsx1426/PLAYNEX-Gaming-Platform
+Technology: HTML, CSS, JavaScript
+Theme: Cyber gaming
