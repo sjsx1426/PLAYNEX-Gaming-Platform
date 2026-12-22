@@ -10,3 +10,9 @@ Thumbs.db
 *.log
 .env
 .env.*
+
+# Local development and build caches
+.cache/
+dist/
+coverage/
+node_modules/
