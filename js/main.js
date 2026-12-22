@@ -24,6 +24,15 @@ document.addEventListener("DOMContentLoaded", () => {
         if (window.lucide) window.lucide.createIcons();
       });
     });
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && navigation.classList.contains("is-open")) {
+        navigation.classList.remove("is-open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.innerHTML = '<i data-lucide="menu"></i>';
+        menuButton.focus();
+        if (window.lucide) window.lucide.createIcons();
+      }
+    });
   }
 
   // Reveal sections as they enter the viewport.
