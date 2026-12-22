@@ -12,3 +12,8 @@
 - Playable mini-games: planned
 - Authentication and scores: planned
 - Live tournaments: planned
+
+## Delivery principle
+
+Each milestone should preserve the existing static experience, remain
+responsive, and ship with focused documentation and verification.
