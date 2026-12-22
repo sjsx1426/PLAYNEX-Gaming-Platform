@@ -11,3 +11,8 @@
 - Check navigation, reveal effects, and keyboard focus.
 - Confirm that links and local CSS/JavaScript paths resolve.
 - Update relevant documentation for visible or architectural changes.
+
+## Pull request scope
+
+Keep each pull request focused on one feature, fix, or documentation change.
+Do not include unrelated formatting or refactoring work in the same change.
