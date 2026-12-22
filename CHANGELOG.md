@@ -11,3 +11,7 @@
 
 - Cyber-themed responsive landing page.
 - Game, tournament, leaderboard, and early-access sections.
+
+### Notes
+
+- Authentication and live rankings are not included in Phase 1.
