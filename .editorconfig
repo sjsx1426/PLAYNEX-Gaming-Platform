@@ -11,3 +11,6 @@ trim_trailing_whitespace = true
 [*.md]
 trim_trailing_whitespace = false
 max_line_length = 100
+
+[*.{html,css,js,xml}]
+indent_size = 2
