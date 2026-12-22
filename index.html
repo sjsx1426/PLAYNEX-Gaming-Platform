@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PLAYNEX — enter the arena, complete challenges, and climb the leaderboard.">
+  <title>PLAYNEX — Enter the Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="PLAYNEX home"><span class="brand-mark">P</span>PLAY<span>NEX</span><i>.</i></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><i data-lucide="menu"></i></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#games">Games</a>
+      <a class="nav-link" href="#tournaments">Tournaments</a>
+      <a class="nav-link" href="#leaderboard">Leaderboard</a>
+      <a class="nav-link" href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="button button-small button-ghost login-link" href="#join">Login</a>
+      <a class="button button-small button-primary" href="#join">Register <i data-lucide="arrow-up-right"></i></a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> THE NEXT LEVEL STARTS HERE</div>
+        <h1>PLAY HARD.<br><span>RISE HIGHER.</span></h1>
+        <p class="hero-description">Your arena for skill, strategy, and serious competition. Take on the challenge, earn your place, and make every match count.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#games">Explore games <i data-lucide="arrow-up-right"></i></a>
+          <a class="button button-ghost" href="#tournaments"><i data-lucide="trophy"></i> View tournaments</a>
+        </div>
+        <div class="hero-proof">
+          <div class="avatar-stack"><span>J</span><span>K</span><span>M</span><span>+</span></div>
+          <div><strong>Built for challengers</strong><small>Find your next competition</small></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Abstract cyber gaming artwork">
+        <div class="visual-grid"></div>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core"><div class="core-inner">PX</div></div>
+        <div class="float-tag tag-top"><span class="tag-icon"><i data-lucide="zap"></i></span><span><small>YOUR NEXT MATCH</small><b>STARTS NOW</b></span></div>
+        <div class="float-tag tag-bottom"><span class="live-pulse"></span><span><small>ARENA STATUS</small><b>READY TO PLAY</b></span></div>
+        <div class="visual-label">PLAYNEX // 001</div>
+      </div>
+      <div class="hero-side-note">COMPETE <span>•</span> IMPROVE <span>•</span> CONQUER</div>
+    </section>
+
+    <section class="stats-strip section-shell reveal" aria-label="Platform highlights">
+      <div><strong>01</strong><span>One arena</span></div>
+      <div><strong>24/7</strong><span>Challenges</span></div>
+      <div><strong>∞</strong><span>Ways to improve</span></div>
+      <div class="stats-cta"><span>YOUR RANK IS WAITING</span><a href="#leaderboard">See the leaderboard <i data-lucide="arrow-right"></i></a></div>
+    </section>
+
+    <section class="content-section section-shell" id="games">
+      <div class="section-heading reveal"><div><div class="eyebrow">CHOOSE YOUR BATTLE</div><h2>THE <span>ARENA</span></h2></div><a class="text-link" href="#join">Explore all games <i data-lucide="arrow-up-right"></i></a></div>
+      <div class="game-grid">
+        <article class="game-card game-card-featured reveal">
+          <div class="game-art art-reaction"><div class="art-crosshair"></div><span class="art-code">REFLEX / 001</span><span class="art-word">REACT</span></div>
+          <div class="game-info"><div><span class="game-type">SKILL • SOLO</span><h3>Reaction Rush</h3><p>Test your reflexes under pressure.</p></div><a class="round-arrow" href="#join" aria-label="Play Reaction Rush"><i data-lucide="arrow-up-right"></i></a></div>
+        </article>
+        <article class="game-card reveal">
+          <div class="game-art art-memory"><div class="memory-symbol">✣</div><span class="art-code">FOCUS / 002</span><span class="art-word">RECALL</span></div>
+          <div class="game-info"><div><span class="game-type">PUZZLE • SOLO</span><h3>Memory Matrix</h3><p>Remember the pattern. Beat the clock.</p></div><a class="round-arrow" href="#join" aria-label="Play Memory Matrix"><i data-lucide="arrow-up-right"></i></a></div>
+        </article>
+        <article class="game-card reveal">
+          <div class="game-art art-aim"><div class="aim-target"><span></span></div><span class="art-code">PRECISION / 003</span><span class="art-word">AIM</span></div>
+          <div class="game-info"><div><span class="game-type">ACCURACY • SOLO</span><h3>Aim Protocol</h3><p>Make every move count.</p></div><a class="round-arrow" href="#join" aria-label="Play Aim Protocol"><i data-lucide="arrow-up-right"></i></a></div>
+        </article>
+      </div>
+      <p class="section-footnote"><i data-lucide="info"></i> Game cards are launch-page previews. Playable game modes will be added in the next phase.</p>
+    </section>
+
+    <section class="tournament-section" id="tournaments">
+      <div class="tournament-inner section-shell">
+        <div class="tournament-copy reveal"><div class="eyebrow"><span class="status-dot"></span> THE COMPETITIVE CIRCUIT</div><h2>DON'T JUST<br>PLAY. <span>COMPETE.</span></h2><p>Step into the tournament zone. Track upcoming events, prepare your strategy, and get ready to challenge the field.</p><a class="button button-primary" href="#join">Enter the circuit <i data-lucide="arrow-up-right"></i></a></div>
+        <div class="event-panel reveal"><div class="event-panel-top"><span>FEATURED EVENT</span><span class="event-status">COMING SOON</span></div><div class="event-emblem"><i data-lucide="trophy"></i></div><div class="event-title">THE FIRST STRIKE</div><p>PLAYNEX OPEN • SEASON 01</p><div class="event-meta"><div><small>FORMAT</small><b>Solo / Ranked</b></div><div><small>STATUS</small><b>Registration soon</b></div></div><div class="event-progress"><span></span></div><small class="event-note">Tournament registration will open in a future release.</small></div>
+      </div>
+    </section>
+
+    <section class="leaderboard-section section-shell" id="leaderboard">
+      <div class="section-heading reveal"><div><div class="eyebrow">THE ONES TO WATCH</div><h2>TOP <span>PLAYERS</span></h2></div><span class="season-chip"><span class="status-dot"></span> SEASON 01 • PREVIEW</span></div>
+      <div class="leaderboard reveal">
+        <div class="leader-row leader-head"><span>RANK</span><span>PLAYER</span><span>POINTS</span><span>STATUS</span></div>
+        <div class="leader-row"><span class="rank rank-gold">01</span><span class="player"><b class="player-avatar">NX</b><b>NovaX</b></span><strong>12,840 XP</strong><span class="player-status">TOP 1</span></div>
+        <div class="leader-row"><span class="rank rank-silver">02</span><span class="player"><b class="player-avatar avatar-blue">V</b><b>Vortex</b></span><strong>11,290 XP</strong><span class="player-status">RISING</span></div>
+        <div class="leader-row"><span class="rank rank-bronze">03</span><span class="player"><b class="player-avatar avatar-purple">K</b><b>Kairo</b></span><strong>10,760 XP</strong><span class="player-status">RISING</span></div>
+      </div>
+      <p class="section-footnote"><i data-lucide="info"></i> Sample leaderboard data for the visual prototype; live rankings require a backend.</p>
+    </section>
+
+    <section class="join-section section-shell" id="join">
+      <div class="join-card reveal"><div class="join-glow"></div><div class="eyebrow">YOUR NEXT MOVE</div><h2>THE ARENA IS<br><span>CALLING.</span></h2><p>Get ready to play, compete, and climb. Your journey starts here.</p><a class="button button-primary" href="mailto:hello@playnex.example?subject=PLAYNEX%20early%20access">Get early access <i data-lucide="arrow-up-right"></i></a><span class="join-watermark">PX</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell" id="about"><a class="brand" href="#home"><span class="brand-mark">P</span>PLAY<span>NEX</span><i>.</i></a><p>Built for challengers. Made for the next level.</p><div class="footer-bottom"><span>© <span id="year"></span> PLAYNEX. Concept project.</span><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
