@@ -4,6 +4,7 @@
     <tile>
       <TileColor>#070a0d</TileColor>
       <TileSquare150x150logo src="assets/playnex-mstile.svg"/>
+      <TileWide310x150logo src="assets/playnex-wide.svg"/>
     </tile>
   </msapplication>
 </browserconfig>

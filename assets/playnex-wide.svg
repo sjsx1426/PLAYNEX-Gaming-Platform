@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 150">
+  <rect width="310" height="150" rx="12" fill="#070a0d"/>
+  <path d="M35 35h80v55l-25 25H35zm20 18v44h34l6-6V53z" fill="#a2ff49"/>
+  <text x="145" y="92" fill="#edf4f2" font-family="Arial, sans-serif" font-size="38" font-weight="700">PLAYNEX</text>
+</svg>
