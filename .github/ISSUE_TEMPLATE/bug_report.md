@@ -19,3 +19,9 @@ labels: bug
 - Operating system:
 - Viewport size:
 - Console output or error message:
+
+## Frequency
+
+- [ ] Happens every time
+- [ ] Happens intermittently
+- [ ] Happens once
