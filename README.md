@@ -28,3 +28,7 @@ js/
 
 Open `index.html` in a browser, or serve the project directory with a local
 development server such as VS Code Live Server.
+
+No build step or package installation is required for the Phase 1 prototype.
+Use a modern browser and connect to the internet to load Google Fonts and Lucide
+icons from their CDN providers.
