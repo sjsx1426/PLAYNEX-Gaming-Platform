@@ -1,0 +1,20 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Local logs and environment files
+*.log
+.env
+.env.*
+
+# Local development and build caches
+.cache/
+dist/
+coverage/
+node_modules/
+playwright-report/
+test-results/
