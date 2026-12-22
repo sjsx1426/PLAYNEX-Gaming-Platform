@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+Disallow: /assets/private/
+Sitemap: https://sjsx1426.github.io/PLAYNEX-Gaming-Platform/sitemap.xml
