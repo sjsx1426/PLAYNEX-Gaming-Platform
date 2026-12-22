@@ -1,2 +1,30 @@
-# PLAYNEX-Gaming-Platform
-A cyber-themed competitive gaming platform featuring mini-games, tournaments, player rankings, and interactive dashboards.
+# PLAYNEX Gaming Platform
+
+PLAYNEX is a cyber-themed competitive gaming platform concept for skill challenges,
+tournaments, and player rankings.
+
+## Phase 1
+
+The first release establishes the responsive landing experience:
+
+- Homepage and mobile navigation
+- Featured game preview cards
+- Tournament preview
+- Sample leaderboard
+- Early-access call to action
+
+## Project structure
+
+```text
+index.html
+css/
+  style.css
+  responsive.css
+js/
+  main.js
+```
+
+## Run locally
+
+Open `index.html` in a browser, or serve the project directory with a local
+development server such as VS Code Live Server.
